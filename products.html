@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description"
+    content="NCM - Naincy Motors: Complete product catalog featuring Johnson DC motors, PMDC inline & worm gear motors, N-50, N-40, stepper motors, synchronous gear motors – detailed specifications.">
+  <meta name="keywords"
+    content="Johnson DC motor, PMDC gear motor, worm gear motor, N-50, N-40, stepper motor, synchronous gear motor, Naincy Motors, product catalog">
+  <title>NCM - Complete Motor Product Catalog | Johnson, PMDC, Stepper & Synchronous</title>
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&family=Poppins:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fafcff;
+      color: #1e293b;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    :root {
+      --primary-blue: #0f2b6d;
+      --primary-blue-light: #1e4a9e;
+      --accent-orange: #f97316;
+      --accent-orange-dark: #ea580c;
+      --dark-grey: #0f172a;
+      --light-grey: #f8fafc;
+      --mid-grey: #e2e8f0;
+      --white: #ffffff;
+      --shadow-sm: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+      --shadow-md: 0 20px 30px -12px rgba(0, 0, 0, 0.1);
+      --shadow-hover: 0 25px 35px -12px rgba(0, 0, 0, 0.15);
+      --transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+      padding: 0.8rem 2rem;
+    }
+
+    .nav-container {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo img {
+      width: 70px;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(249, 115, 22, 0.4);
+    }
+
+    .logo h1 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, var(--primary-blue), var(--accent-orange));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .logo span {
+      color: var(--primary-blue);
+      background: none;
+    }
+
+    .logo small {
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: var(--accent-orange);
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: var(--dark-grey);
+      transition: var(--transition);
+      font-size: 1rem;
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--accent-orange);
+      transition: width 0.3s;
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      width: 100%;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent-orange);
+    }
+
+    .menu-icon {
+      display: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+      color: var(--primary-blue);
+    }
+
+    /* Floating buttons */
+    .float-buttons {
+      position: fixed;
+      bottom: 2rem;
+      right: 1.5rem;
+      z-index: 1100;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .whatsapp-float,
+    .call-float {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      transition: transform 0.2s;
+      color: white;
+      font-size: 1.8rem;
+      text-decoration: none;
+    }
+
+    .whatsapp-float {
+      background: #25D366;
+    }
+
+    .call-float {
+      background: var(--primary-blue);
+    }
+
+    .whatsapp-float:hover,
+    .call-float:hover {
+      transform: scale(1.08);
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 2rem;
+      left: 1.5rem;
+      background: var(--primary-blue);
+      color: white;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s;
+      z-index: 1000;
+    }
+
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .back-to-top:hover {
+      background: var(--accent-orange);
+      transform: translateY(-3px);
+    }
+
+    /* Sections */
+    section {
+      padding: 5rem 2rem;
+      position: relative;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: linear-gradient(125deg, #f0f4fe 0%, #e9f0fa 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .hero-text {
+      flex: 1;
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    .hero-text h2 {
+      font-size: 3rem;
+      font-weight: 800;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, var(--primary-blue), var(--accent-orange));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      margin: 1.5rem 0;
+      color: #334155;
+    }
+
+    .btn-primary {
+      background: linear-gradient(95deg, var(--accent-orange), var(--accent-orange-dark));
+      border: none;
+      padding: 0.9rem 2rem;
+      font-weight: 700;
+      border-radius: 40px;
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: var(--transition);
+      display: inline-block;
+      text-decoration: none;
+      box-shadow: 0 8px 18px rgba(249, 115, 22, 0.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 25px rgba(249, 115, 22, 0.4);
+    }
+
+    .hero-icon i {
+      font-size: 12rem;
+      color: var(--accent-orange);
+      filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.1));
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .section-title {
+      font-size: 2.3rem;
+      font-weight: 800;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      margin-bottom: 3rem;
+      color: var(--primary-blue);
+      position: relative;
+    }
+
+    .section-title:after {
+      content: '';
+      width: 80px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent-orange), #fbbf24);
+      display: block;
+      margin: 0.8rem auto 0;
+      border-radius: 4px;
+    }
+
+    /* Product grid */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+      grid-auto-rows: 1fr;
+    }
+
+    .product-search {
+      max-width: 500px;
+      margin: 0 auto 2rem;
+      display: flex;
+      gap: 10px;
+      position: relative;
+    }
+
+    .product-search input {
+      flex: 1;
+      padding: 1rem 1.5rem;
+      border: 2px solid var(--mid-grey);
+      border-radius: 50px;
+      font-size: 1rem;
+      transition: var(--transition);
+    }
+
+    .product-search input:focus {
+      outline: none;
+      border-color: var(--accent-orange);
+      box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.1);
+    }
+
+    #clearSearch {
+      background: var(--accent-orange);
+      border: none;
+      color: white;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+    }
+
+    .product-card {
+      background: var(--white);
+      border-radius: 28px;
+      padding: 0;
+      text-align: center;
+      transition: all 0.4s ease;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(0, 0, 0, 0.03);
+      position: relative;
+      overflow: hidden;
+      perspective: 1000px;
+      height: 480px;
+    }
+
+    .product-flip {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transition: transform 0.6s;
+      transform-style: preserve-3d;
+    }
+
+    .product-card:hover .product-flip {
+      transform: rotateY(180deg);
+    }
+
+    .product-front, .product-back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      display: flex;
+      flex-direction: column;
+      padding: 1.8rem 1.5rem;
+      box-sizing: border-box;
+    }
+
+    .product-back {
+      background: linear-gradient(145deg, var(--primary-blue), var(--primary-blue-light));
+      color: white;
+      transform: rotateY(180deg);
+      border-radius: 28px;
+    }
+
+    .product-back h4 {
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+    }
+
+    .product-back .specs {
+      background: rgba(255,255,255,0.1);
+      color: white;
+      backdrop-filter: blur(10px);
+      flex-grow: 1;
+      overflow-y: auto;
+    }
+
+    .product-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 5px;
+      background: linear-gradient(90deg, var(--accent-orange), var(--primary-blue));
+      transform: scaleX(0);
+      transition: transform 0.4s ease;
+      transform-origin: left;
+    }
+
+    .product-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .product-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .product-img {
+      width: 100%;
+      max-height: 170px;
+      object-fit: contain;
+      margin-bottom: 1rem;
+      border-radius: 20px;
+      background: #f1f5f9;
+      padding: 1rem;
+      transition: transform 0.3s;
+    }
+
+    .product-card:hover .product-img {
+      transform: scale(1.02);
+    }
+
+    .product-card h3 {
+      font-size: 1.5rem;
+      margin: 1.2rem 0 0.5rem 0;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .product-icon {
+      color: var(--accent-orange);
+      font-size: 1.2rem;
+      width: 24px;
+    }
+
+    .product-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--primary-blue), var(--accent-orange));
+      color: white;
+      padding: 0.3rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin: 0.5rem 0;
+    }
+
+    .specs {
+      font-size: 0.85rem;
+      background: var(--light-grey);
+      padding: 0.8rem;
+      border-radius: 20px;
+      margin: 1rem 0;
+      font-weight: 500;
+      text-align: left;
+      line-height: 1.5;
+    }
+
+    .specs ul {
+      margin-left: 1.2rem;
+      margin-top: 0.3rem;
+    }
+
+    .specs li {
+      margin-bottom: 0.2rem;
+    }
+
+    .enquiry-btn {
+      background: none;
+      border: 1.5px solid var(--primary-blue);
+      color: var(--primary-blue);
+      padding: 0.6rem 1.4rem;
+      border-radius: 40px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      margin-top: 0.5rem;
+    }
+
+    .enquiry-btn:hover {
+      background: var(--primary-blue);
+      color: white;
+      border-color: transparent;
+      transform: scale(1.02);
+    }
+
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 2000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.8);
+      backdrop-filter: blur(5px);
+    }
+
+    .modal-content {
+      background: white;
+      margin: 5% auto;
+      padding: 0;
+      border-radius: 24px;
+      width: 90%;
+      max-width: 600px;
+      max-height: 80vh;
+      overflow-y: auto;
+      position: relative;
+      animation: modalSlide 0.3s ease;
+    }
+
+    @keyframes modalSlide {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .close {
+      position: absolute;
+      right: 20px;
+      top: 20px;
+      font-size: 2.5rem;
+      font-weight: bold;
+      cursor: pointer;
+      color: #aaa;
+      z-index: 10;
+    }
+
+    .close:hover { color: var(--accent-orange); }
+
+    /* Contact section */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 1rem 1.2rem;
+      margin-bottom: 1rem;
+      border: 1px solid var(--mid-grey);
+      border-radius: 28px;
+      font-family: inherit;
+      background: white;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      outline: none;
+      border-color: var(--accent-orange);
+      box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.1);
+    }
+
+    .contact-info {
+      background: linear-gradient(145deg, #ffffff, #f9f9ff);
+      padding: 2rem;
+      border-radius: 32px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-info i {
+      color: var(--accent-orange);
+      width: 32px;
+      margin-right: 12px;
+    }
+
+    .map {
+      margin-top: 2rem;
+      border-radius: 24px;
+      overflow: hidden;
+    }
+
+    /* Footer */
+    .main-footer {
+      background: #0a0f1c;
+      color: #cbd5e6;
+      padding: 3rem 2rem 1.5rem;
+      border-top: 4px solid var(--accent-orange);
+    }
+
+    .footer-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+    }
+
+    .footer-col h3 {
+      font-size: 1.3rem;
+      margin-bottom: 1.5rem;
+      color: white;
+      position: relative;
+      display: inline-block;
+    }
+
+    .footer-col h3:after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      width: 45px;
+      height: 3px;
+      background: var(--accent-orange);
+    }
+
+    .footer-col a {
+      color: #cbd5e6;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+
+    .footer-col a:hover {
+      color: var(--accent-orange);
+      padding-left: 5px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .social-links a {
+      background: #1e293b;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.3s;
+    }
+
+    .social-links a:hover {
+      background: var(--accent-orange);
+      color: white;
+      transform: translateY(-3px);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 2rem;
+      margin-top: 2rem;
+      border-top: 1px solid rgba(203, 213, 230, 0.15);
+      font-size: 0.8rem;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .menu-icon {
+        display: block;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: rgba(255, 255, 255, 0.98);
+        flex-direction: column;
+        align-items: center;
+        padding: 2rem 0;
+        transform: translateY(-200%);
+        transition: 0.3s;
+        z-index: 999;
+      }
+
+      .nav-links.active {
+        transform: translateY(0);
+      }
+
+      .hero-text h2 {
+        font-size: 2rem;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 3rem 1.2rem;
+      }
+
+      .products-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="image/NCM logo.jpeg" alt="NCM Logo" onerror="this.src='https://placehold.co/70x70?text=NCM';">
+        <div>
+          <h1>NCM <span>- Naincy Motors</span></h1><small>Complete Product Catalog</small>
+        </div>
+      </div>
+      <div class="menu-icon" id="menuIcon"><i class="fas fa-bars"></i></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#product-catalog" class="active">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Floating WhatsApp & Call -->
+  <div class="float-buttons">
+    <a href="https://wa.me/918097942700?text=Hello%20NCM%2C%20I%20need%20details%20about%20your%20motor%20catalog"
+      class="whatsapp-float" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="tel:+918097942700" class="call-float"><i class="fas fa-phone-alt"></i></a>
+  </div>
+  <div class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></div>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h2>Precision Motors for Every Application</h2>
+        <p>Johnson DC • PMDC Inline/Worm • N‑50 / N‑40 • Stepper • Synchronous Gear Motors</p>
+        <a href="#product-catalog" class="btn-primary">Browse Products <i class="fas fa-arrow-down"></i></a>
+      </div>
+      <div class="hero-icon">
+        <i class="fas fa-microchip"></i>
+        <i class="fas fa-gear fa-spin"
+          style="--fa-animation-duration:12s; margin-left:-30px; font-size:9rem; color:var(--primary-blue);"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Catalog Section -->
+  <section id="product-catalog" style="background: var(--light-grey);">
+    <div class="container reveal">
+<h2 class="section-title">Complete Motor Range – Technical Specifications</h2>
+      <div class="product-search">
+        <input type="text" id="searchInput" placeholder="🔍 Search motors by name, voltage or RPM...">
+        <button id="clearSearch"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="products-grid" id="detailedProductsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" style="background: var(--white);">
+    <div class="container reveal">
+      <h2 class="section-title">Request a Quote</h2>
+      <div class="contact-grid">
+        <div class="contact-form">
+          <form id="contactForm">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <textarea rows="4" id="message"
+              placeholder="Tell us which motor you need (model, RPM, voltage, quantity)..."></textarea>
+            <button type="submit" class="btn-primary">Send Enquiry <i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+        <div class="contact-info">
+          <p><i class="fas fa-map-marker-alt"></i> <strong>Address:</strong> Shital Ind. Gala No 6, Nr Bhayander Fatak,
+            Mira Bhayander Rd, Bhayender (E), Thane - 401107</p>
+          <p><i class="fas fa-phone-alt"></i> <strong>Phone:</strong> <a href="tel:+918097942700">8097942700</a> , <a
+              href="tel:+919819516680">9819516680</a></p>
+          <p><i class="fas fa-envelope"></i> <strong>Email:</strong> naincymotors2024@gmail.com</p>
+          <div class="map">
+            <iframe
+              src="https://maps.google.com/maps?q=Mira%20Bhayander%20Rd%2C%20Bhayander%20East%2C%20Thane%20401107&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              width="100%" height="200" style="border:0; border-radius: 20px;" allowfullscreen=""
+              loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+      <!-- Quick View Modal -->
+      <div id="quickViewModal" class="modal">
+        <div class="modal-content">
+          <span class="close">&times;</span>
+          <div id="modalBody"></div>
+        </div>
+      </div>
+
+      <div class="footer-container">
+        <div class="footer-col">
+        <h3>NCM - Naincy Motors</h3>
+        <p>Premium DC gear motors, PMDC, stepper & synchronous motors. Quality since 2025.</p>
+        <div class="social-links">
+          <a href="https://wa.me/918097942700"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#product-catalog">Products</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p><i class="fas fa-phone-alt"></i> +91 8097942700</p>
+        <p><i class="fas fa-envelope"></i> naincymotors2024@gmail.com</p>
+      </div>
+      <div class="footer-col">
+        <h3>Specialties</h3>
+        <ul>
+          <li>Johnson DC Motors</li>
+          <li>PMDC Inline / Worm</li>
+          <li>N‑50 / N‑40 Series</li>
+          <li>Stepper & Synchronous</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">Website Design by Polytrophic System Pvt. Ltd | <i class="fas fa-cog fa-spin"></i>
+      Innovation in Motion</div>
+  </footer>
+
+  <script>
+    // Detailed product data
+const detailedProducts = [
+      {
+        name: "N-40 Square Gear Motor",
+        description: "Compact square body DC gear motor with high torque output, perfect for robotics, actuators & small automation.",
+        specs: "<strong>Voltage:</strong> 12V / 24V DC<br><strong>RPM:</strong> 10-300 RPM<br><strong>Torque:</strong> Up to 15 Nm<br><strong>Gearing:</strong> Metal spur gears, square flange mount, IP50 rating.",
+        imgUrl: "image/N-40,square gear motor.jpeg",
+        icon: "fas fa-cube"
+      },
+      {
+        name: "N-50 DC Gear Motor",
+        description: "Heavy-duty N-50 series DC gear motor for industrial machinery, conveyors & heavy load applications.",
+        specs: "<strong>Voltage:</strong> 12V / 24V DC<br><strong>RPM:</strong> 5-500 RPM<br><strong>Torque:</strong> 20-50 Nm<br><strong>Gearing:</strong> Helical metal gears, high overload capacity, long life.",
+        imgUrl: "image/N-50,dc gear motor.jpeg",
+        icon: "fas fa-cogs"
+      },
+      {
+        name: "Pop Corn DC Motors",
+        description: "Specialized continuous duty DC motors for popcorn vending machines & food processing equipment.",
+        specs: "<strong>Voltage:</strong> 12V / 24V DC<br><strong>RPM:</strong> 30-60 RPM<br><strong>Torque:</strong> 8-12 Nm<br><strong>Features:</strong> IP54 protection, thermal overload, 24/7 operation rated.",
+        imgUrl: "image/pop corn dc motors.jpeg",
+        icon: "fas fa-fire"
+      },
+      {
+        name: "Arti Machine Motors",
+        description: "Ultra-quiet low-speed DC gear motors for religious puja/arti machines & decorative displays.",
+        specs: "<strong>Voltage:</strong> 12V DC<br><strong>RPM:</strong> 10-25 RPM<br><strong>Torque:</strong> 2-5 Nm<br><strong>Features:</strong> Silent operation, reversible, compact design.",
+        imgUrl: "image/Arti machine motors.jpeg",
+        icon: "fas fa-pray"
+      },
+      {
+        name: "Synchronous Gear Motor 0.5-60 RPM",
+        description: "AC synchronous gear motors with constant speed for timing, display & signaling applications.",
+        specs: "<strong>Voltage:</strong> 110V / 220V AC 50Hz<br><strong>RPM:</strong> 0.5, 1, 3, 5, 12, 30, 60 RPM<br><strong>Torque:</strong> Up to 30 Nm<br><strong>Features:</strong> Reversible, low power consumption.",
+        imgUrl: "image/synchronous gear motor.jpeg",
+        icon: "fas fa-sync-alt"
+      },
+      {
+        name: "Stepper Motors",
+        description: "High precision NEMA stepper motors with microstepping for CNC, 3D printers & automation.",
+        specs: "<strong>Type:</strong> NEMA 17/23/34<br><strong>Step angle:</strong> 1.8° / 0.9°<br><strong>Voltage:</strong> 12-48V DC<br><strong>Holding torque:</strong> 0.2-12 Nm",
+        imgUrl: "image/sttepar motors.jpeg",
+        icon: "fas fa-steps"
+      },
+      {
+        name: "PMDC Gear Motor",
+        description: "Permanent Magnet DC gear motors with instant high starting torque for battery powered applications.",
+        specs: "<strong>Voltage:</strong> 12V-180V DC<br><strong>RPM:</strong> 10-500 RPM<br><strong>Torque:</strong> Up to 40 Nm<br><strong>Gearing:</strong> Inline planetary or worm.",
+        imgUrl: "image/pmdc gear motor.jpeg",
+        icon: "fas fa-magnet"
+      },
+      {
+        name: "N-3040 DC Square Gear Motors",
+        description: "Premium square flange DC gear motor combining N30/N40 performance for high-demand applications.",
+        specs: "<strong>Voltage:</strong> 12V / 24V DC<br><strong>RPM:</strong> 3.5-1000 RPM<br><strong>Torque:</strong> 5-25 Nm<br><strong>Gearing:</strong> Precision planetary, square mounting.",
+        imgUrl: "image/N-3040 dc square gear motors.jpeg",
+        icon: "fas fa-square"
+      },
+      {
+        name: "DC Planetary Gear Motors",
+        description: "High efficiency planetary gear DC motors for precision robotics and automation projects.",
+        specs: "<strong>Voltage:</strong> 6V-36V DC<br><strong>RPM:</strong> 5-1000 RPM<br><strong>Torque:</strong> Up to 50 Nm<br><strong>Ratio:</strong> 1:5 to 1:1000.",
+        imgUrl: "image/DC palenetray gear motors.jpeg",
+        icon: "fas fa-globe"
+      },
+      {
+        name: "Robotics DC Motors",
+        description: "Optimized DC motors for robotics applications with center shaft for encoder mounting.",
+        specs: "<strong>Voltage:</strong> 12V / 24V DC<br><strong>RPM:</strong> 100-300 RPM<br><strong>Torque:</strong> 1-10 Nm<br><strong>Features:</strong> Encoder ready, D-shaped shaft.",
+        imgUrl: "image/Robotics dc motors.jpeg",
+        icon: "fas fa-robot"
+      },
+      {
+        name: "DC Worm Gear Motors",
+        description: "Self-locking worm gear DC motors for lifts, gates and high torque low speed applications.",
+        specs: "<strong>Voltage:</strong> 12V / 24V DC<br><strong>RPM:</strong> 10-100 RPM<br><strong>Torque:</strong> Up to 60 Nm<br><strong>Features:</strong> Self-locking, high reduction ratio.",
+        imgUrl: "image/DC worm gear motors.jpeg",
+        icon: "fas fa-bug"
+      },
+      {
+        name: "PMDC Worm Gear Motors",
+        description: "Permanent magnet worm gear motors with high starting torque and self-locking mechanism.",
+        specs: "<strong>Voltage:</strong> 12V-48V DC<br><strong>RPM:</strong> 5-150 RPM<br><strong>Torque:</strong> 15-80 Nm<br><strong>Gearing:</strong> Bronze worm gear.",
+        imgUrl: "image/pmdc worm gear motors.jpeg",
+        icon: "fas fa-magnet"
+      },
+      {
+        name: "AC Speed Control Motor",
+        description: "AC motors with built-in speed controller for variable speed applications.",
+        specs: "<strong>Voltage:</strong> 220V AC<br><strong>Power:</strong> 25W-100W<br><strong>Speed control:</strong> 0-100% via potentiometer<br><strong>RPM:</strong> 0-2800 RPM.",
+        imgUrl: "image/AC speed control motor.jpeg",
+        icon: "fas fa-tachometer-alt"
+      },
+      {
+        name: "VFD Motor (Variable Frequency Drive)",
+        description: "Industrial AC motors compatible with VFD for precise speed and torque control.",
+        specs: "<strong>Voltage:</strong> 220V / 415V AC<br><strong>Power:</strong> 0.5HP-10HP<br><strong>RPM:</strong> 0-3000 RPM variable<br><strong>Features:</strong> VFD ready, inverter duty.",
+        imgUrl: "image/vfd.jpeg",
+        icon: "fas fa-plug"
+      }
+    ];
+
+    // Build product cards
+    const grid = document.getElementById('detailedProductsGrid');
+    if (grid) {
+      detailedProducts.forEach((prod, index) => {
+        const card = document.createElement('div');
+        card.className = 'product-card';
+        card.innerHTML = `
+        <div class="product-flip">
+          <div class="product-front">
+            <img class="product-img" src="${prod.imgUrl}" alt="${prod.name}" loading="lazy" onerror="this.src='https://placehold.co/400x300?text=${prod.name.replace(/\\s+/g, '+')}';">
+            <i class="product-icon fas ${prod.icon || 'fas fa-gear'}"></i>
+            <h3>${prod.name}</h3>
+            <div class="product-badge">${prod.icon ? 'PREMIUM' : 'NEW'}</div>
+            <button class="enquiry-btn quick-view-btn" data-product="${prod.name}" data-index="${index}">👁️ Quick View</button>
+          </div>
+          <div class="product-back">
+            <h4>Key Features</h4>
+            <div class="specs">${prod.specs}</div>
+            <button class="enquiry-btn" data-product="${prod.name}">📩 Get Quote</button>
+          </div>
+        </div>
+      `;
+        grid.appendChild(card);
+      });
+    }
+
+    // Enquiry button -> scroll to contact & prefill message
+    function attachEnquiry() {
+      document.querySelectorAll('.enquiry-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const product = btn.getAttribute('data-product');
+          const contactSec = document.getElementById('contact');
+          if (contactSec) {
+            contactSec.scrollIntoView({ behavior: 'smooth' });
+            const msgField = document.getElementById('message');
+            if (msgField) msgField.value = `Hi NCM, I am interested in "${product}". Please share full technical datasheet, price, and delivery details.`;
+          }
+        });
+      });
+    }
+
+    // Contact form submission
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        alert('Thank you! Our motor expert will get back to you within 2 hours.');
+        contactForm.reset();
+      });
+    }
+
+    // Mobile menu toggle
+    const menuIcon = document.getElementById('menuIcon');
+    const navLinks = document.getElementById('navLinks');
+    if (menuIcon) {
+      menuIcon.addEventListener('click', () => navLinks.classList.toggle('active'));
+      document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => navLinks.classList.remove('active'));
+      });
+    }
+
+    // Back to top
+    const backBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) backBtn.classList.add('show');
+      else backBtn.classList.remove('show');
+    });
+    backBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    function revealScroll() {
+      reveals.forEach(el => {
+        const windowHeight = window.innerHeight;
+        const revealTop = el.getBoundingClientRect().top;
+        const revealPoint = 120;
+        if (revealTop < windowHeight - revealPoint) el.classList.add('active');
+        else if (revealTop > windowHeight) el.classList.remove('active');
+      });
+    }
+    window.addEventListener('scroll', revealScroll);
+    revealScroll();
+
+    // Search functionality
+    const searchInput = document.getElementById('searchInput');
+    const clearSearch = document.getElementById('clearSearch');
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        const query = e.target.value.toLowerCase();
+        clearSearch.style.display = query ? 'block' : 'none';
+        document.querySelectorAll('.product-card').forEach(card => {
+          const name = card.querySelector('h3').textContent.toLowerCase();
+          const specs = card.querySelector('.specs')?.textContent.toLowerCase() || '';
+          card.style.display = name.includes(query) || specs.includes(query) ? '' : 'none';
+        });
+      });
+      clearSearch.addEventListener('click', () => {
+        searchInput.value = '';
+        clearSearch.style.display = 'none';
+        document.querySelectorAll('.product-card').forEach(card => card.style.display = '');
+      });
+    }
+
+    // Quick view modal
+    const modal = document.getElementById('quickViewModal');
+    const modalBody = document.getElementById('modalBody');
+    const closeBtn = document.querySelector('.close');
+    document.addEventListener('click', (e) => {
+      if (e.target.classList.contains('quick-view-btn')) {
+        const index = parseInt(e.target.dataset.index);
+        const prod = detailedProducts[index];
+        modalBody.innerHTML = `
+          <img src="${prod.imgUrl}" alt="${prod.name}" style="width:100%; border-radius:20px; margin-bottom:1rem;">
+          <h2>${prod.name}</h2>
+          <p>${prod.description}</p>
+          <div class="specs">${prod.specs}</div>
+        `;
+        modal.style.display = 'block';
+      }
+    });
+    if (closeBtn) closeBtn.addEventListener('click', () => modal.style.display = 'none');
+    window.addEventListener('click', (e) => {
+      if (e.target === modal) modal.style.display = 'none';
+    });
+
+    attachEnquiry();
+
+    // Active nav highlight
+    const currentPage = window.location.pathname.split('/').pop();
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      const href = link.getAttribute('href');
+      if (href === 'product.html' || (href === '#product-catalog' && (currentPage === 'product.html' || currentPage === ''))) {
+        // active class already in HTML for specific links
+      }
+    });
+  </script>
+</body>
+
+</html>
